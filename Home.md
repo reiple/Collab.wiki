@@ -1,4 +1,7 @@
 
+### 관련 링크
+  * Google docs: [https://docs.google.com/document/d/1DMIOPT-71ufdqlGz3Zm_k1p9u45pJtvB_Vum7LTAom0/edit](https://docs.google.com/document/d/1DMIOPT-71ufdqlGz3Zm_k1p9u45pJtvB_Vum7LTAom0/edit)
+
 ### 1. Commit message Rule
  * Type, 제목, 본문, 꼬리말(선택사항)
  * 본문의 한 줄에 72자를 넘기면 안 됩니다.
